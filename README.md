@@ -64,6 +64,7 @@
 - [How to Lead a Successful Remote Team - Polly](https://www.polly.ai/blog/wfh-part-ii-how-to-lead-a-successful-remote-team)
 
 ## Apps
+- [CareerBoom](https://careerboom.ai) - AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 - [Remote HQ](https://www.remotehq.com/)
 
 - [Slack](https://slack.com/)
